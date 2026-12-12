@@ -1,27 +1,27 @@
 class Piperace < Formula
   desc "Expose local ports through a Piperace tunnel"
   homepage "https://piperace.com"
-  version "1.7.26"
+  version "1.7.27"
 
   on_macos do
     on_arm do
-      url "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.26/piperace-darwin-arm64"
-      sha256 "5ca8335aaaa7d6d8c1bf7a7fab36e853e02cd6f52d25ac83e039279b690aae31"
+      url "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.27/piperace-darwin-arm64"
+      sha256 "abbcf7282284a2fdd43fc39369134529926cfaeecc4b08fe5edab1e5a203ba99"
     end
     on_intel do
-      url "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.26/piperace-darwin-amd64"
-      sha256 "d737a50ccb7089f4db441b984b17cb78e6156a9567a6a1be712a3051e481ba99"
+      url "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.27/piperace-darwin-amd64"
+      sha256 "dedadf593a43dbc9b4703029b0e75118dfa7cbfbcb8b49e1504fc7047a5644a1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.26/piperace-linux-arm64"
-      sha256 "5ecb773bbbe0effa9ae5a440ab1603fd60716a9b47fe713f1e0699f689dbe5c1"
+      url "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.27/piperace-linux-arm64"
+      sha256 "41c4cc0dc88198257abcc8d69d79e4114389d3b2f4fddedc33a69b447dee037e"
     end
     on_intel do
-      url "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.26/piperace-linux-amd64"
-      sha256 "ccbf685639b1bc78d732a307f1feab268be5b278c4c96850e3acbde571ea96fa"
+      url "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.27/piperace-linux-amd64"
+      sha256 "09eac760e54938d3f0da429fbed99888b3a093ddab569d44a4bff33ca44f3220"
     end
   end
 
